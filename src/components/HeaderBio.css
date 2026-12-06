@@ -1,0 +1,46 @@
+.intro {
+  flex-direction: column;   /* avatar em cima, balão embaixo */
+  gap: 1.25rem;             /* espaço para a setinha respirar */
+}
+
+.intro__avatar {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease-in-out;
+}
+
+.intro__avatar:hover {
+  transition: filter 0.3s ease-in-out;
+  filter: grayscale(10%);
+}
+
+.intro__bubble {
+  position: relative;
+  width: 100%;
+  max-width: 20%;
+  padding: 1rem 1.25rem;
+  background-color: #F4EEE0;
+  border-radius: 16px;
+  text-align: justify;
+}
+
+/* setinha apontando para o avatar */
+.intro__bubble::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-style: solid;
+  border-width: 0 10px 12px 10px;
+  border-color: transparent transparent #F4EEE0 transparent;
+}
+
+.intro__links {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
